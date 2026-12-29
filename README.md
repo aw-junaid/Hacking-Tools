@@ -654,6 +654,7 @@
 - **[ThreatMiner](http://threatminer.org/)**: Threat analysis tool for malware, domains, and IPs.
 - **[SOC Radar](http://socradar.io/)**: Threat intelligence and attack surface monitoring tool.
 - **[Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools)**: Free Infostealer intelligence toolset
+- **[Dark Radar](https://investigation.darkradar.com/investigate)**: Infostealer leak search and free API for domains, emails and usernames
 
 ### Vulnerability & Malware Tools
 
